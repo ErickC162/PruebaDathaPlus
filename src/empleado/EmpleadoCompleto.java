@@ -16,6 +16,8 @@ public class EmpleadoCompleto extends Empleado {
         super(nombre, apellido, id, salarioBase);
     }
     
+    /*Método para calcular el salario según:
+    salario base + 10% del salario base*/
     @Override
     public float calcularSalario(){
         this.salarioFinal = (float) (this.salarioBase + (this.salarioBase*0.1));
