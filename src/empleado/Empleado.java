@@ -13,7 +13,7 @@ public class Empleado {
     protected String apellido;
     protected int id;
     protected float salarioBase;
-    private float salarioFinal;
+    protected float salarioFinal;
     
     //Constructor para inicializar: necesario todos los campos
     public Empleado(String nombre, String apellido, int id, float salarioBase) {
@@ -46,7 +46,9 @@ public class Empleado {
     public int getId() {
         return id;
     }
-
+    
+    /*Método para calcular salario que va a ser calculado por cada uno de las
+    clases hijas*/
     public float calcularSalario(){
         return salarioFinal;
     }
