@@ -16,7 +16,7 @@ public class Empleado {
     protected float salarioFinal;
     
     //Constructor para inicializar: necesario todos los campos
-    public Empleado(String nombre, String apellido, int id, float salarioBase) {
+    public Empleado(String nombre, String apellido, int id) {
         this.nombre = nombre;
         this.apellido = apellido;
         this.id = id;
@@ -53,5 +53,9 @@ public class Empleado {
         return salarioFinal;
     }
     
+    public String mostrarInformacion(){
+        return "Nombre: " + this.nombre + " Apellido: " + this.apellido + 
+                " id: " + id + " Salario: " + this.salarioFinal;
+    }
 }
 

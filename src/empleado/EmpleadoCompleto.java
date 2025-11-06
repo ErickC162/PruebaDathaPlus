@@ -13,7 +13,7 @@ package empleado;
 empleado*/
 public class EmpleadoCompleto extends Empleado {
     public EmpleadoCompleto(String nombre, String apellido, int id, float salarioBase){
-        super(nombre, apellido, id, salarioBase);
+        super(nombre, apellido, id);
     }
     
     /*Método para calcular el salario según:

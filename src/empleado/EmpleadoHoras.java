@@ -15,11 +15,40 @@ public class EmpleadoHoras extends Empleado {
     private float pagoHora;
     
     //constructor modificado para que esté de acuerdo a lo que se necesita
-    public EmpleadoHoras(String nombre, String apellido, int id, float salarioBase
+    public EmpleadoHoras(String nombre, String apellido, int id
             , int numeroHoras, float pagoHora){
-        super(nombre, apellido, id, salarioBase);
+        super(nombre, apellido, id);
         this.numeroHoras = numeroHoras;
         this.pagoHora = pagoHora;
+    }
+
+    public int getNumeroHoras() {
+        return numeroHoras;
+    }
+
+    public void setNumeroHoras(int numeroHoras) {
+        this.numeroHoras = numeroHoras;
+    }
+
+    public float getPagoHora() {
+        return pagoHora;
+    }
+
+    public void setPagoHora(float pagoHora) {
+        this.pagoHora = pagoHora;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+
+    public float getSalarioFinal() {
+        return salarioFinal;
+    }
+
+    public void setSalarioFinal(float salarioFinal) {
+        this.salarioFinal = salarioFinal;
     }
     
     
