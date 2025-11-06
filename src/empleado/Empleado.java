@@ -9,5 +9,47 @@ package empleado;
  * @author Erick
  */
 public class Empleado {
+    protected String nombre;
+    protected String apellido;
+    protected int id;
+    protected float salarioBase;
+    private float salarioFinal;
+    
+    //Constructor para inicializar: necesario todos los campos
+    public Empleado(String nombre, String apellido, int id, float salarioBase) {
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.id = id;
+        this.salarioBase = salarioBase;
+    }
+
+    /*Setters para todos los atributos, que permiten editar los mismos si es 
+    que existiera algún error en su registro previo*/
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void setApellido(String apellido) {
+        this.apellido = apellido;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setSalarioBase(float salarioBase) {
+        this.salarioBase = salarioBase;
+    }
+    
+    /*Getter para retornar id, único atributo que se debe permitir llamar de 
+    manera independiente*/
+    public int getId() {
+        return id;
+    }
+
+    public float calcularSalario(){
+        return salarioFinal;
+    }
     
 }
+
