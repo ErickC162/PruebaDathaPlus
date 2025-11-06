@@ -57,11 +57,12 @@ public class Main {
                         System.out.println("Ingrese el pago por hora:");
                         pagoHora = leer.nextFloat();
                         EmpleadoHoras e = new EmpleadoHoras(nombre, apellido, id, numeroHoras, pagoHora);
-                        
+                        System.out.println(e.mostrarInformacion());
                     } else if (tipoEmpleado.equals('N')) {
                         System.out.println("Ingrese el salario base:");
                         salarioBase = leer.nextFloat();
                         EmpleadoCompleto ec = new EmpleadoCompleto(nombre, apellido, id,salarioBase);
+                        System.out.println(ec.mostrarInformacion());
                     } else {
                         System.out.println("Ingrese una opción correcta");
                     }
